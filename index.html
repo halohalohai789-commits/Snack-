@@ -1,0 +1,28 @@
+print("LOGIN")
+
+u = input("Username: ")
+p = input("Password: ")
+
+if u == "admin":
+    if p == "123":
+        print("Login berhasil")
+
+        print("ABSENSI")
+        print("1 Hadir")
+        print("2 Izin")
+        print("3 Sakit")
+
+        x = input("Pilih: ")
+
+        if x == "1":
+            print("Hadir")
+        elif x == "2":
+            print("Izin")
+        elif x == "3":
+            print("Sakit")
+        else:
+            print("Pilihan salah")
+    else:
+        print("Password salah")
+else:
+    print("Username salah")
